@@ -3,11 +3,11 @@
     <name>dde::insider::InsiderWorker</name>
     <message>
         <source>Display manager switch successful</source>
-        <translation>Display Manager-Wechsel erfolgreich</translation>
+        <translation>Wechsel der Anzeigeverwaltung erfolgreich</translation>
     </message>
     <message>
         <source>Display manager switch successful, changes will take effect after a restart.</source>
-        <translation>Display Manager-Wechsel erfolgreich, Änderungen werden nach einem Neustart wirksam.</translation>
+        <translation>Wechsel des Display-Managers erfolgreich, Änderungen werden nach einem Neustart wirksam.</translation>
     </message>
     <message>
         <source>Restart Now</source>
@@ -29,7 +29,7 @@
     <name>InsiderMain</name>
     <message>
         <source>New Display Manager</source>
-        <translation>Neuer Display Manager</translation>
+        <translation>Neuer Display-Manager</translation>
     </message>
     <message>
         <source>New Input Method</source>
@@ -45,11 +45,11 @@
     </message>
     <message>
         <source>Currently stable Display Manager (LightDM)</source>
-        <translation type="unfinished"/>
+        <translation>Aktuell stabiler Display-Manager (LightDM)</translation>
     </message>
     <message>
         <source>Technology preview Display Manager/Window Manager (DDM/Treeland)</source>
-        <translation type="unfinished"/>
+        <translation>Technologievorschau-Anzeigeverwaltung/Fensterverwaltung (DDM/Treeland)</translation>
     </message>
     <message>
         <source>When experiencing the Treeland environment in a virtual machine, ensure 3D acceleration is enabled. Please note that the current Treeland environment does not support running Wine applications.</source>
